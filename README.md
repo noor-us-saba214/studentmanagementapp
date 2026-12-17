@@ -1,0 +1,1 @@
+StudentManagementApp is an Android application built with Java, XML, and Firebase (Authentication and Realtime Database). It features a splash screen, user login and registration, real-time student management (add, edit, delete, and search), and a custom launcher icon.
